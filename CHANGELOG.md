@@ -1,5 +1,11 @@
 # Changes
 
+## 2026-12-01 Published native HubSpot status (review candidate)
+
+- Separate the official site's native HubSpot availability statement from the historical November account snapshot and the existing Zapier recipe.
+- Keep native account eligibility, permissions, mapping and synchronization untested until an authorized product check; CSV verification is not CRM synchronization.
+- Preserve Salesforce/Pipedrive coming-soon status, MCP limits and single-entry use-case onboarding. See [maintenance QA](qa/2026-12-01/README.md).
+
 ## 2026-11-03 Contacts and integration availability
 
 - Align product wording with the observed Contacts interface and the official in-app MCP guide; installation does not configure a connection.
