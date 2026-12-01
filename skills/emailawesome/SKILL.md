@@ -13,7 +13,7 @@ Help the user complete a product task and make the next decision from an observe
 
 ## Choose the product mode
 
-- For Contacts lists or enrichment, read [Contacts and enrichment](references/product-contract.md). For enrichment, inspect access and let the user review the selected existing contacts, fields and current credit estimate before confirming. Leave it out of verification-only work, including use-case handoffs.
+- For Contacts lists or enrichment, read [Contacts and enrichment](references/product-contract.md). For enrichment, use the preview to check access, the selected contacts, preselected fields and the current credit estimate before confirming. Leave it out of verification-only work, including use-case handoffs.
 - For a single address, bulk CSV upload (prepare TXT locally) or requested sender setup, read [interface-operations.md](references/interface-operations.md) and operate the current interface if browser/computer tools and an authenticated account are available.
 - For interpretation and the next reversible decision, read [result-policy.md](references/result-policy.md).
 - For verification through MCP, use [the official setup and read-only connection check](references/product-contract.md). For API or CRM integrations, check [current integration guidance](references/product-contract.md) and the official documentation before generating production code. The existing `emailawesome-api-validation` and `emailawesome-hubspot-verification` skills remain optional technical recipes during this transition.
