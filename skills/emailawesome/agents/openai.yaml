@@ -1,6 +1,6 @@
 interface:
-  display_name: "Email Awesome"
-  short_description: "Use Email Awesome to verify addresses and lists"
-  default_prompt: "Use $emailawesome to inspect my account, choose single or bulk verification, run the requested small check, and explain the final result and any pending work."
+  display_name: "EmailAwesome"
+  short_description: "Verify emails, review Contacts and guide enrichment"
+  default_prompt: "Use $emailawesome to inspect my account and help with the verification or Contacts task I ask for. Show any relevant credit estimate and explain the observed result and pending work."
 policy:
   allow_implicit_invocation: true

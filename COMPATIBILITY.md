@@ -20,4 +20,4 @@ Preserve each installed skill's full folder, including relative references and s
 
 ## Optional product integration
 
-The official in-app MCP guide is available through the product skill’s current contract. The browser route does not require MCP. A client, connection, credentials and authorization are separate from the Markdown installation; no connector is installed or configured by this package.
+See [verification through MCP](skills/emailawesome/references/product-contract.md#verification-through-mcp) for supported clients and a read-only connection check. MCP is optional. Configure and authorize it separately from the Markdown installation.
