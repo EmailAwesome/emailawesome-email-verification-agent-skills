@@ -2,7 +2,7 @@
 
 Primary product skill:
 
-- `emailawesome` - operate current single and bulk verification through browser/computer use when available, guide Warm-up, reconcile final results and explain visible usage. No MCP is assumed.
+- `emailawesome` - verify addresses and lists, reconcile results, guide Contacts and optional enrichment, and use the official verification MCP when configured and authorized.
 
 Existing technical recipes:
 

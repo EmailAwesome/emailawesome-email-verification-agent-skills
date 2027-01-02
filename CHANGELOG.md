@@ -1,5 +1,14 @@
 # Changes
 
+## 2026-12-01 Contacts, enrichment and integration guidance (review candidate)
+
+- Load the current Contacts and enrichment route when requested. Keep plan eligibility, the credit preview, observed usage and returned fields separate.
+- Link the public verification MCP guide and start with a read-only connection check. Keep the verification and Contacts workflows separate.
+
+- Separate the official site's native HubSpot availability statement from the historical November account snapshot and the existing Zapier recipe.
+- Keep native account eligibility, permissions, mapping and synchronization untested until an authorized product check; CSV verification is not CRM synchronization.
+- Preserve Salesforce/Pipedrive coming-soon status, MCP limits and single-entry use-case onboarding. See [maintenance QA](qa/2026-12-01/README.md).
+
 ## 2026-11-03 Contacts and integration availability
 
 - Align product wording with the observed Contacts interface and the official in-app MCP guide; installation does not configure a connection.
